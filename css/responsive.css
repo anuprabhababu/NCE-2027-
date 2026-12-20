@@ -1,0 +1,45 @@
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 10px;
+    }
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    nav {
+        display: none;
+        width: 100%;
+    }
+    nav.active {
+        display: block;
+    }
+    .nav-links {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+    .nav-links a {
+        font-size: 15px;
+    }
+    .hero {
+        min-height: 75vh;
+    }
+    .hero h2 {
+        font-size: 18px;
+    }
+    .conference-date,
+    .tagline {
+        font-size: 16px;
+    }
+    .about-section,
+    .news-section {
+        padding: 45px 7%;
+    }
+}

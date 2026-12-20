@@ -1,0 +1,438 @@
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url('../assets/images/college.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    position: relative;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 8vw, 100px);
+    margin-bottom: 35px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.conference-date {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.tagline {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.register-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: white;
+    color: #173c55;
+}
+
+.about-section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about-section h2,
+.news-section h2 {
+    color: #173c55;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.department {
+    background: #f2f6f8;
+}
+
+.news-section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.news-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.news-card {
+    background: #f3f6f8;
+    padding: 30px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.footer {
+    background: #173c55;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+
+/* Inner Pages */
+
+.page-banner {
+    background: #173c55;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.page-banner h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+.content-section {
+    padding: 65px 10%;
+    line-height: 1.8;
+}
+
+.content-section h2 {
+    color: #173c55;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.content-section p {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    font-size: 17px;
+    text-align: justify;
+}
+
+.alternate-section {
+    background: #f2f6f8;
+}
+
+.content-section ul {
+    max-width: 900px;
+    margin: auto;
+    padding-left: 25px;
+}
+
+.content-section li {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.theme-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.theme-card {
+    background: #f2f6f8;
+    padding: 30px;
+    border-radius: 8px;
+    flex: 1 1 250px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.theme-card h3 {
+    color: #173c55;
+    margin-bottom: 15px;
+}
+
+
+/* Important Dates Page */
+
+.dates-container {
+    max-width: 850px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.date-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background: #f2f6f8;
+    border-left: 5px solid #173c55;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.date-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.date-icon {
+    background: #173c55;
+    color: white;
+    min-width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.date-details h3 {
+    color: #173c55;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.date-details p {
+    margin: 0;
+    color: #555;
+}
+
+.highlight-date {
+    background: #e5eef3;
+    border-left-color: #c18b36;
+}
+
+.highlight-date .date-icon {
+    background: #c18b36;
+}
+
+
+/* Keynote Talks Page */
+
+.speaker-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.speaker-card {
+    background: #f2f6f8;
+    width: 280px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.speaker-placeholder {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: #dce6ec;
+    color: #173c55;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-weight: bold;
+}
+
+.speaker-card h3 {
+    color: #173c55;
+    margin-bottom: 10px;
+}
+
+.speaker-card p {
+    text-align: center;
+    font-size: 15px;
+}
+
+.speaker-topic {
+    font-style: italic;
+    margin-top: 15px;
+}
+
+
+/* Programme Schedule Page */
+
+.schedule-wrapper {
+    overflow-x: auto;
+    max-width: 950px;
+    margin: 40px auto;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 18px 22px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.schedule-table th {
+    background: #173c55;
+    color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+    background: #f2f6f8;
+}
+
+
+/* Venue Page */
+
+.venue-card {
+    max-width: 750px;
+    margin: 30px auto 50px;
+    padding: 35px;
+    background: #f2f6f8;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 5px solid #173c55;
+}
+
+.venue-card h3 {
+    color: #173c55;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.map-container {
+    max-width: 950px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+/* Registration Page */
+
+.registration-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.registration-card {
+    background: #f2f6f8;
+    padding: 30px;
+    width: 260px;
+    border-radius: 8px;
+    text-align: center;
+    border-top: 4px solid #173c55;
+}
+
+.registration-card h3 {
+    color: #173c55;
+    margin-bottom: 15px;
+}
+
+.registration-note {
+    background: #e5eef3;
+    padding: 30px;
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: center;
+    border-radius: 8px;
+}
+
+
+/* Committee Pages */
+
+.committee-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1050px;
+    margin: 40px auto;
+}
+
+.committee-card {
+    background: #f2f6f8;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    border-bottom: 4px solid #173c55;
+}
+
+.committee-card h3 {
+    color: #173c55;
+    margin-bottom: 15px;
+}
+
+.committee-card p {
+    text-align: center;
+}
+
+
+/* Contact Page */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.contact-card {
+    background: #f2f6f8;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    border-top: 4px solid #173c55;
+}
+
+.contact-card h3 {
+    color: #173c55;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    text-align: center;
+}

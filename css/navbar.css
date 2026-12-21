@@ -1,22 +1,29 @@
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
 .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 5%;
-    background: white;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: rgba(11, 18, 32, 0.96);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-size: 22px;
-    font-weight: bold;
-    color: #173c55;
+    gap: 12px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
 }
 
 .logo img {
@@ -27,22 +34,42 @@
 
 .nav-links {
     display: flex;
+    align-items: center;
     list-style: none;
-    gap: 18px;
+    gap: 20px;
 }
 
 .nav-links a {
-    color: #222;
-    font-size: 14px;
+    color: #C5D0E0;
+    font-size: 13px;
     font-weight: 600;
+    transition: 0.3s ease;
+    position: relative;
+    padding: 8px 0;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: #147d91;
+    color: white;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
 }
 
 .menu-toggle {
     display: none;
+    color: white;
     font-size: 25px;
     background: none;
     border: none;

@@ -1,16 +1,58 @@
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+:root {
+    --bg-main: #0B1220;
+    --bg-section: #101C2E;
+    --bg-card: #14243B;
+    --primary: #2563EB;
+    --accent: #20C4D8;
+    --text-main: #F8FAFC;
+    --text-muted: #A8B6CC;
+    --border: rgba(255, 255, 255, 0.10);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    color: #222;
-    background: #ffffff;
-    line-height: 1.6;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background: var(--bg-main);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Outfit', sans-serif;
+    line-height: 1.2;
 }
 
 a {
     text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    background: var(--primary);
+    color: white;
 }

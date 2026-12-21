@@ -1,88 +1,140 @@
+/* ==============================
+   HOMEPAGE HERO
+================================ */
+
 .hero {
-    min-height: 85vh;
-    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url('../assets/images/college.jpg');
+    min-height: 88vh;
+    background: linear-gradient( 90deg, rgba(5, 12, 25, 0.92), rgba(5, 12, 25, 0.68), rgba(5, 12, 25, 0.45)), url('../assets/images/college.jpg');
     background-size: cover;
-    background-position: center center;
+    background-position: center;
     background-repeat: no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     color: white;
-    padding: 50px 20px;
-}
-
-.hero-content {
-    max-width: 900px;
+    padding: 80px 20px;
     position: relative;
 }
 
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient( circle at center, transparent 20%, rgba(5, 12, 25, 0.35) 100%);
+}
+
+.hero-content {
+    max-width: 1050px;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1s ease;
+}
+
 .hero h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(55px, 8vw, 100px);
-    margin-bottom: 35px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(65px, 10vw, 115px);
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #FFFFFF, #20C4D8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .hero h2 {
-    font-family: Georgia, serif;
-    font-size: 23px;
-    font-weight: normal;
-    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(17px, 2.5vw, 25px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    margin-bottom: 25px;
 }
 
 .conference-date {
-    font-family: Georgia, serif;
-    font-size: 19px;
-    font-style: italic;
-    margin-bottom: 35px;
+    font-size: 17px;
+    color: #D5E2F2;
+    margin-bottom: 18px;
 }
 
 .tagline {
-    font-family: Georgia, serif;
-    font-size: 20px;
+    font-size: 18px;
     font-style: italic;
+    color: var(--accent);
     margin-bottom: 35px;
 }
 
 .register-btn {
     display: inline-block;
-    padding: 12px 25px;
+    padding: 15px 38px;
     color: white;
-    border: 1px solid white;
-    border-radius: 5px;
-    font-size: 18px;
-    transition: 0.3s;
+    background: linear-gradient(135deg, #2563EB, #087FAF);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3);
 }
 
 .register-btn:hover {
-    background: white;
-    color: #173c55;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 35px rgba(32, 196, 216, 0.35);
+    background: linear-gradient(135deg, #087FAF, #2563EB);
 }
 
+
+/* ==============================
+   ABOUT SECTIONS
+================================ */
+
 .about-section {
-    padding: 70px 10%;
+    padding: 90px 10%;
     text-align: center;
+    background: var(--bg-main);
 }
 
 .about-section h2,
 .news-section h2 {
-    color: #173c55;
+    font-family: 'Outfit', sans-serif;
+    color: white;
+    font-size: 32px;
     margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.about-section h2::after,
+.news-section h2::after {
+    content: '';
+    display: block;
+    width: 55px;
+    height: 3px;
+    margin: 15px auto 0;
+    background: var(--accent);
+    border-radius: 5px;
 }
 
 .about-section p {
-    max-width: 900px;
+    max-width: 850px;
     margin: auto;
-    font-size: 17px;
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.9;
 }
 
 .department {
-    background: #f2f6f8;
+    background: var(--bg-section);
 }
 
+
+/* ==============================
+   NEWS SECTION
+================================ */
+
 .news-section {
-    padding: 70px 10%;
+    padding: 90px 10%;
     text-align: center;
+    background: var(--bg-main);
 }
 
 .news-container {
@@ -90,76 +142,132 @@
     justify-content: center;
     gap: 25px;
     flex-wrap: wrap;
+    margin-top: 40px;
 }
 
 .news-card {
-    background: #f3f6f8;
-    padding: 30px;
-    border-radius: 8px;
-    width: 300px;
+    background: var(--bg-card);
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    width: 320px;
+    text-align: left;
+    transition: 0.3s ease;
 }
+
+.news-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.news-card h3 {
+    color: var(--accent);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.news-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+
+/* ==============================
+   FOOTER
+================================ */
 
 .footer {
-    background: #173c55;
+    background: #070D18;
     color: white;
     text-align: center;
-    padding: 35px 20px;
+    padding: 50px 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer h3 {
+    font-size: 26px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 12px;
 }
 
 
-/* Inner Pages */
+/* ==============================
+   INNER PAGE BANNERS
+================================ */
 
 .page-banner {
-    background: #173c55;
+    background: linear-gradient(120deg, #0B1220, #142C4B, #10213A);
     color: white;
     text-align: center;
-    padding: 75px 20px;
+    padding: 90px 20px;
+    border-bottom: 1px solid var(--border);
 }
 
 .page-banner h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(35px, 5vw, 55px);
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(38px, 5vw, 60px);
     margin-bottom: 15px;
 }
 
 .page-banner p {
-    font-size: 18px;
+    color: var(--text-muted);
+    font-size: 17px;
 }
 
+
+/* ==============================
+   INNER PAGE CONTENT
+================================ */
+
 .content-section {
-    padding: 65px 10%;
-    line-height: 1.8;
+    padding: 75px 10%;
+    line-height: 1.9;
+    background: var(--bg-main);
 }
 
 .content-section h2 {
-    color: #173c55;
+    color: white;
     text-align: center;
-    font-family: Georgia, serif;
-    font-size: 30px;
-    margin-bottom: 30px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    margin-bottom: 35px;
 }
 
 .content-section p {
     max-width: 1000px;
     margin: 0 auto 20px;
-    font-size: 17px;
+    font-size: 16px;
+    color: var(--text-muted);
     text-align: justify;
 }
 
 .alternate-section {
-    background: #f2f6f8;
+    background: var(--bg-section);
 }
 
 .content-section ul {
     max-width: 900px;
     margin: auto;
     padding-left: 25px;
+    color: var(--text-muted);
 }
 
 .content-section li {
     margin-bottom: 12px;
-    font-size: 17px;
+    font-size: 16px;
 }
+
+
+/* ==============================
+   THEME CARDS
+================================ */
 
 .theme-container {
     display: flex;
@@ -169,21 +277,30 @@
 }
 
 .theme-card {
-    background: #f2f6f8;
+    background: var(--bg-card);
     padding: 30px;
-    border-radius: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
     flex: 1 1 250px;
     max-width: 350px;
     text-align: center;
+    transition: 0.3s ease;
+}
+
+.theme-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
 }
 
 .theme-card h3 {
-    color: #173c55;
+    color: var(--accent);
     margin-bottom: 15px;
 }
 
 
-/* Important Dates Page */
+/* ==============================
+   IMPORTANT DATES
+================================ */
 
 .dates-container {
     max-width: 850px;
@@ -198,23 +315,24 @@
     align-items: center;
     gap: 25px;
     padding: 25px;
-    background: #f2f6f8;
-    border-left: 5px solid #173c55;
-    border-radius: 8px;
-    transition: 0.3s;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    transition: 0.3s ease;
 }
 
 .date-card:hover {
     transform: translateX(5px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left-color: var(--accent);
 }
 
 .date-icon {
-    background: #173c55;
+    background: var(--primary);
     color: white;
     min-width: 55px;
     height: 55px;
-    border-radius: 50%;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -223,27 +341,29 @@
 }
 
 .date-details h3 {
-    color: #173c55;
+    color: white;
     margin-bottom: 8px;
     font-size: 20px;
 }
 
 .date-details p {
     margin: 0;
-    color: #555;
+    color: var(--text-muted);
 }
 
 .highlight-date {
-    background: #e5eef3;
-    border-left-color: #c18b36;
+    background: #192D49;
+    border-left-color: var(--accent);
 }
 
 .highlight-date .date-icon {
-    background: #c18b36;
+    background: #087FAF;
 }
 
 
-/* Keynote Talks Page */
+/* ==============================
+   KEYNOTE SPEAKERS
+================================ */
 
 .speaker-container {
     display: flex;
@@ -254,101 +374,128 @@
 }
 
 .speaker-card {
-    background: #f2f6f8;
+    background: var(--bg-card);
     width: 280px;
-    padding: 25px;
-    border-radius: 10px;
+    padding: 30px 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
     text-align: center;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.speaker-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
 }
 
 .speaker-placeholder {
     width: 130px;
     height: 130px;
     border-radius: 50%;
-    background: #dce6ec;
-    color: #173c55;
+    background: #203B5D;
+    color: var(--accent);
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 20px;
     font-weight: bold;
+    border: 3px solid var(--accent);
 }
 
 .speaker-card h3 {
-    color: #173c55;
+    color: white;
     margin-bottom: 10px;
 }
 
 .speaker-card p {
+    color: var(--text-muted);
     text-align: center;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .speaker-topic {
+    color: var(--accent) !important;
     font-style: italic;
     margin-top: 15px;
 }
 
 
-/* Programme Schedule Page */
+/* ==============================
+   PROGRAMME SCHEDULE
+================================ */
 
 .schedule-wrapper {
     overflow-x: auto;
     max-width: 950px;
     margin: 40px auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
 }
 
 .schedule-table {
     width: 100%;
     border-collapse: collapse;
-    background: white;
+    background: var(--bg-card);
 }
 
 .schedule-table th,
 .schedule-table td {
     padding: 18px 22px;
-    border: 1px solid #ddd;
+    border-bottom: 1px solid var(--border);
     text-align: left;
 }
 
 .schedule-table th {
-    background: #173c55;
+    background: #1D3B63;
     color: white;
 }
 
+.schedule-table td {
+    color: var(--text-muted);
+}
+
 .schedule-table tr:nth-child(even) {
-    background: #f2f6f8;
+    background: #192A42;
 }
 
 
-/* Venue Page */
+/* ==============================
+   VENUE
+================================ */
 
 .venue-card {
     max-width: 750px;
     margin: 30px auto 50px;
     padding: 35px;
-    background: #f2f6f8;
-    border-radius: 10px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: 12px;
     text-align: center;
-    border-top: 5px solid #173c55;
 }
 
 .venue-card h3 {
-    color: #173c55;
+    color: white;
     margin-bottom: 15px;
     font-size: 24px;
+}
+
+.venue-card p {
+    text-align: center;
 }
 
 .map-container {
     max-width: 950px;
     margin: 30px auto;
     overflow: hidden;
-    border-radius: 10px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
 }
 
 
-/* Registration Page */
+/* ==============================
+   REGISTRATION
+================================ */
 
 .registration-container {
     display: flex;
@@ -359,30 +506,44 @@
 }
 
 .registration-card {
-    background: #f2f6f8;
-    padding: 30px;
+    background: var(--bg-card);
+    padding: 35px 25px;
     width: 260px;
-    border-radius: 8px;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
     text-align: center;
-    border-top: 4px solid #173c55;
+    transition: 0.3s ease;
+}
+
+.registration-card:hover {
+    transform: translateY(-6px);
+    border-top-color: var(--accent);
 }
 
 .registration-card h3 {
-    color: #173c55;
+    color: var(--accent);
     margin-bottom: 15px;
 }
 
+.registration-card p {
+    text-align: center;
+}
+
 .registration-note {
-    background: #e5eef3;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
     padding: 30px;
     max-width: 700px;
     margin: 40px auto;
     text-align: center;
-    border-radius: 8px;
+    border-radius: 12px;
 }
 
 
-/* Committee Pages */
+/* ==============================
+   COMMITTEE
+================================ */
 
 .committee-container {
     display: grid;
@@ -393,15 +554,22 @@
 }
 
 .committee-card {
-    background: #f2f6f8;
+    background: var(--bg-card);
     padding: 30px 20px;
     text-align: center;
-    border-radius: 8px;
-    border-bottom: 4px solid #173c55;
+    border: 1px solid var(--border);
+    border-bottom: 3px solid var(--primary);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.committee-card:hover {
+    border-bottom-color: var(--accent);
+    transform: translateY(-5px);
 }
 
 .committee-card h3 {
-    color: #173c55;
+    color: var(--accent);
     margin-bottom: 15px;
 }
 
@@ -410,7 +578,9 @@
 }
 
 
-/* Contact Page */
+/* ==============================
+   CONTACT
+================================ */
 
 .contact-container {
     display: grid;
@@ -421,18 +591,67 @@
 }
 
 .contact-card {
-    background: #f2f6f8;
+    background: var(--bg-card);
     padding: 30px 20px;
     text-align: center;
-    border-radius: 8px;
-    border-top: 4px solid #173c55;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: 10px;
 }
 
 .contact-card h3 {
-    color: #173c55;
+    color: var(--accent);
     margin-bottom: 15px;
 }
 
 .contact-card p {
     text-align: center;
+}
+
+
+/* ==============================
+   ANIMATIONS
+================================ */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==============================
+   GENERAL RESPONSIVENESS
+================================ */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 75vh;
+        padding: 60px 20px;
+    }
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+    .hero h2 {
+        letter-spacing: 1px;
+    }
+    .about-section,
+    .news-section,
+    .content-section {
+        padding: 60px 7%;
+    }
+    .date-card {
+        gap: 15px;
+        padding: 20px;
+    }
+    .schedule-table th,
+    .schedule-table td {
+        padding: 13px;
+        font-size: 14px;
+    }
 }

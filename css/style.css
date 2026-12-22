@@ -1,17 +1,14 @@
-/* ==============================
-   GLOBAL STYLES
-================================ */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 :root {
-    --bg-main: #0B1220;
-    --bg-section: #101C2E;
-    --bg-card: #14243B;
-    --primary: #2563EB;
-    --accent: #20C4D8;
-    --text-main: #F8FAFC;
-    --text-muted: #A8B6CC;
-    --border: rgba(255, 255, 255, 0.10);
+    --primary: #075D58;
+    --primary-dark: #164C48;
+    --accent: #C8AD68;
+    --bg-main: #F5F2E8;
+    --bg-card: #FFFFFF;
+    --bg-alt: #EDE9DC;
+    --text-main: #24413E;
+    --text-muted: #647572;
+    --border: #E5E0D3;
 }
 
 * {
@@ -25,9 +22,9 @@ html {
 }
 
 body {
-    font-family: 'Inter', sans-serif;
-    color: var(--text-main);
+    font-family: 'DM Sans', sans-serif;
     background: var(--bg-main);
+    color: var(--text-main);
     line-height: 1.7;
 }
 
@@ -35,8 +32,8 @@ h1,
 h2,
 h3,
 h4 {
-    font-family: 'Outfit', sans-serif;
-    line-height: 1.2;
+    font-family: 'Playfair Display', serif;
+    color: var(--primary);
 }
 
 a {
@@ -44,15 +41,15 @@ a {
     color: inherit;
 }
 
-button {
-    font-family: inherit;
-}
-
 img {
     max-width: 100%;
+    display: block;
 }
 
-::selection {
-    background: var(--primary);
-    color: white;
+section {
+    padding: 60px 8%;
+}
+
+button {
+    font-family: inherit;
 }

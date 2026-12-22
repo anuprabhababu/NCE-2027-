@@ -43,3 +43,76 @@
         padding: 45px 7%;
     }
 }
+
+/* FIX: Mobile and split-screen navigation */
+@media (max-width: 1000px) {
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        overflow: visible;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        margin-left: auto;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 1002;
+    }
+
+    /* Hide navigation by default and remove it from page flow */
+    .navbar > nav {
+        position: absolute !important;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: calc(100vh - 75px);
+        overflow-y: auto;
+        box-sizing: border-box;
+        display: none !important;
+        margin: 0;
+        padding: 10px 5%;
+        background: #0b1220;
+        z-index: 1001;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    }
+
+    /* Homepage navigation */
+    .navbar > nav.active {
+        display: block !important;
+    }
+
+    /* Inner-page navigation */
+    .navbar > nav.nav-links.active {
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .navbar > nav > ul.nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar nav a {
+        display: block;
+        width: 100%;
+        padding: 13px 0;
+        box-sizing: border-box;
+        font-size: 15px;
+    }
+}

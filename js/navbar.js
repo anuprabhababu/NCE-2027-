@@ -1,6 +1,24 @@
-const menuToggle = document.getElementById("menuToggle");
-const nav = document.querySelector("nav");
+document.addEventListener("DOMContentLoaded", function() {
 
-menuToggle.addEventListener("click", () => {
-    nav.classList.toggle("active");
+    const menuToggle = document.getElementById("menuToggle") ||
+        document.getElementById("menu-toggle");
+
+    const navbar = document.querySelector(".navbar nav");
+
+    if (menuToggle && navbar) {
+
+        menuToggle.addEventListener("click", function() {
+            navbar.classList.toggle("active");
+        });
+
+        navbar.querySelectorAll("a").forEach(function(link) {
+            link.addEventListener("click", function() {
+                if (window.innerWidth <= 900) {
+                    navbar.classList.remove("active");
+                }
+            });
+        });
+
+    }
+
 });

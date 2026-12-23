@@ -1,77 +1,198 @@
-/* NAVBAR */
-
 .navbar {
     width: 100%;
-    min-height: 65px;
-    padding: 10px 4%;
-    background: var(--primary);
+    min-height: 90px;
+    background: #142B45;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 8px 3%;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    color: white;
-    font-family: 'Playfair Display', serif;
-    font-size: 20px;
-    font-weight: 600;
+    gap: 12px;
+    color: #FFFFFF;
+    font-size: 23px;
+    font-weight: 700;
+    white-space: nowrap;
 }
 
 .logo img {
-    width: 45px;
-    height: 45px;
+    width: 55px;
+    height: 55px;
     object-fit: contain;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 22px;
     list-style: none;
+}
+
+.nav-links li {
+    position: relative;
 }
 
 .nav-links a {
     color: #FFFFFF;
-    font-size: 13px;
-    font-weight: 500;
-    padding: 8px 0;
-    position: relative;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 0;
     transition: color 0.3s ease;
-}
-
-.nav-links a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    left: 0;
-    bottom: 0;
-    background: var(--accent);
-    transition: width 0.3s ease;
+    white-space: nowrap;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #E8D49C;
+    color: #D69A6B;
 }
 
-.nav-links a:hover::after,
-.nav-links a.active::after {
+
+/* Dropdown */
+
+.nav-links .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    background: #142B45;
+    list-style: none;
+    padding: 10px 0;
+    border-top: 3px solid #B7794B;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1001;
+}
+
+.nav-links .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.nav-links .dropdown-menu li {
     width: 100%;
 }
 
+.nav-links .dropdown-menu a {
+    display: block;
+    padding: 11px 18px;
+    color: #FFFFFF;
+}
+
+.nav-links .dropdown-menu a:hover {
+    background: #315B78;
+    color: #FFFFFF;
+}
+
+
+/* Right side logo and menu */
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    height: 100%;
+}
+
+.navbar-right img {
+    display: block;
+    height: 74px;
+    width: auto;
+    max-width: 210px;
+    object-fit: contain;
+    background: transparent;
+}
+
+
+/* Mobile menu button */
+
 .menu-toggle {
     display: none;
-    color: white;
-    font-size: 26px;
-    cursor: pointer;
-    background: none;
+    background: transparent;
     border: none;
+    color: #FFFFFF;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* Tablet and mobile */
+
+@media (max-width: 900px) {
+    .navbar {
+        min-height: 85px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #142B45;
+        padding: 15px 5%;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+    .navbar nav.active {
+        display: block;
+    }
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+    .nav-links li {
+        width: 100%;
+    }
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 5px;
+        font-size: 15px;
+    }
+    .navbar-right img {
+        height: 68px;
+        max-width: 180px;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 600px) {
+    .navbar {
+        min-height: 75px;
+        padding: 8px 3%;
+    }
+    .logo {
+        font-size: 18px;
+        gap: 7px;
+    }
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+    .navbar-right {
+        gap: 8px;
+    }
+    .navbar-right img {
+        height: 58px;
+        max-width: 140px;
+    }
+    .menu-toggle {
+        font-size: 25px;
+    }
 }

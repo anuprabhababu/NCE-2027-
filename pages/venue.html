@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Venue | NCE³ 2027</title>
+
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/home.css">
@@ -14,8 +15,12 @@
 <body>
 
     <header class="navbar">
-        <div class="logo"><a href="../index.html">NCE³ 2027</a></div>
+        <div class="logo">
+            <a href="../index.html">NCE³ 2027</a>
+        </div>
+
         <button class="menu-toggle" id="menu-toggle">☰</button>
+
         <nav class="nav-links" id="nav-links">
             <a href="../index.html">Home</a>
             <a href="about.html">About</a>
@@ -29,34 +34,87 @@
         </nav>
     </header>
 
+    <!-- Page Banner -->
     <section class="page-banner">
-        <h1>Conference Venue</h1>
-        <p>Join us at Mar Athanasius College of Engineering</p>
+        <div class="banner-content">
+            <span class="banner-label">NCE³ 2027</span>
+            <h1>Conference Venue</h1>
+            <p>Join us at Mar Athanasius College of Engineering</p>
+        </div>
     </section>
 
-    <section class="content-section">
-        <h2>Venue Details</h2>
+    <!-- Venue Details -->
+    <section class="content-section venue-section">
+
+        <div class="section-heading">
+            <span>VISIT US</span>
+            <h2>Venue Details</h2>
+        </div>
 
         <div class="venue-card">
-            <h3>Mar Athanasius College of Engineering</h3>
-            <p>Kothamangalam, Kerala, India</p>
-            <p><strong>Conference:</strong> 1 March 2027</p>
+
+            <div class="venue-icon">MACE</div>
+
+            <div class="venue-info">
+                <span class="venue-label">CONFERENCE VENUE</span>
+
+                <h3>Mar Athanasius College of Engineering</h3>
+
+                <p class="venue-address">
+                    Kothamangalam, Kerala, India
+                </p>
+
+                <div class="venue-divider"></div>
+
+                <p>
+                    <strong>Conference:</strong> 9 March 2027
+                </p>
+
+                <p>
+                    <strong>Organised by:</strong> ISHRAE MACE Students Chapter
+                </p>
+            </div>
+
         </div>
 
-        <h2>Location</h2>
-        <div class="map-container">
-            <iframe src="https://www.google.com/maps?q=Mar%20Athanasius%20College%20of%20Engineering%20Kothamangalam&output=embed" width="100%" height="400" style="border:0;" loading="lazy" allowfullscreen>
-        </iframe>
+        <!-- Location Map -->
+        <div class="location-section">
+
+            <div class="section-heading">
+                <span>FIND US</span>
+                <h2>Location</h2>
+            </div>
+
+            <p class="location-description">
+                The conference will be held at Mar Athanasius College of Engineering, Kothamangalam, Kerala.
+            </p>
+
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps?q=Mar%20Athanasius%20College%20of%20Engineering%20Kothamangalam&output=embed" width="100%" height="450" style="border:0;" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="map-link">
+                <a href="https://www.google.com/maps/search/?api=1&query=Mar+Athanasius+College+of+Engineering+Kothamangalam" target="_blank" rel="noopener noreferrer" class="primary-btn">
+                    Get Directions
+                </a>
+            </div>
+
         </div>
+
     </section>
 
+    <!-- Footer -->
     <footer class="footer">
-        <p>NCE³ 2027 | National Conference on Energy, Environment and Engineering</p>
+        <h3>NCE³ 2027</h3>
+        <p>National Conference on Energy, Environment and Engineering</p>
         <p>Organised by ISHRAE MACE Students Chapter</p>
-        <p>1 March 2027</p>
+        <p>Mar Athanasius College of Engineering, Kothamangalam</p>
+        <p class="copyright">© 2027 NCE³. All Rights Reserved.</p>
     </footer>
 
     <script src="../js/navbar.js"></script>
+
 </body>
 
 </html>

@@ -1,77 +1,107 @@
-/* ==============================
-   NAVIGATION BAR
-================================ */
-
 .navbar {
+    width: 100%;
+    min-height: 80px;
+    background: #142B45;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px 5%;
-    background: rgba(11, 18, 32, 0.96);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 12px 5%;
     position: sticky;
     top: 0;
     z-index: 1000;
-    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
 .logo {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-family: 'Outfit', sans-serif;
+    color: #FFFFFF;
     font-size: 23px;
     font-weight: 700;
-    color: white;
     white-space: nowrap;
 }
 
 .logo img {
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
     object-fit: contain;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
+    gap: 22px;
     list-style: none;
-    gap: 20px;
+}
+
+.nav-links li {
+    position: relative;
 }
 
 .nav-links a {
-    color: #C5D0E0;
-    font-size: 13px;
+    color: #FFFFFF;
+    font-size: 14px;
     font-weight: 600;
-    transition: 0.3s ease;
-    position: relative;
-    padding: 8px 0;
+    padding: 12px 0;
+    transition: color 0.3s ease;
+    white-space: nowrap;
 }
 
-.nav-links a::after {
-    content: '';
+.nav-links a:hover,
+.nav-links a.active {
+    color: #D69A6B;
+}
+
+
+/* Dropdown menu */
+
+.nav-links .dropdown-menu {
+    display: none;
     position: absolute;
+    top: 100%;
     left: 0;
-    bottom: 0;
-    width: 0;
-    height: 2px;
-    background: var(--accent);
-    transition: width 0.3s ease;
+    min-width: 230px;
+    background: #142B45;
+    list-style: none;
+    padding: 10px 0;
+    border-top: 3px solid #B7794B;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1001;
 }
 
-.nav-links a:hover {
-    color: white;
+.nav-links .dropdown:hover .dropdown-menu {
+    display: block;
 }
 
-.nav-links a:hover::after {
+.nav-links .dropdown-menu li {
     width: 100%;
 }
 
+.nav-links .dropdown-menu a {
+    display: block;
+    padding: 11px 18px;
+    color: #FFFFFF;
+}
+
+.nav-links .dropdown-menu a:hover {
+    background: #315B78;
+    color: #FFFFFF;
+}
+
+
+/* Mobile menu button */
+
 .menu-toggle {
     display: none;
-    color: white;
-    font-size: 25px;
-    background: none;
+    background: transparent;
     border: none;
+    color: #FFFFFF;
+    font-size: 28px;
     cursor: pointer;
 }

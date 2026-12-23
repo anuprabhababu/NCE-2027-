@@ -61,6 +61,18 @@
     .nav-links .dropdown:hover .dropdown-menu {
         display: block;
     }
+    /* ISHRAE LOGO */
+    .navbar-right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .navbar-right img {
+        height: 60px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+    }
 }
 
 
@@ -76,6 +88,16 @@
     .logo img {
         width: 40px;
         height: 40px;
+    }
+    /* ISHRAE LOGO ON SMALL SCREENS */
+    .navbar-right img {
+        height: 48px;
+        width: auto;
+        max-width: 140px;
+        object-fit: contain;
+    }
+    .navbar-right {
+        gap: 8px;
     }
     .hero {
         min-height: 75vh;

@@ -4,7 +4,11 @@
 
 .hero {
     min-height: 85vh;
-    background: linear-gradient(rgba(10, 27, 46, 0.78), rgba(10, 27, 46, 0.85)), url("../assets/images/college.jpg");
+    background: linear-gradient(
+    rgba(10, 27, 46, 0.38),
+    rgba(10, 27, 46, 0.48)
+    ),
+    url("../assets/images/college.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

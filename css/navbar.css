@@ -1,198 +1,249 @@
-.navbar {
-    width: 100%;
-    min-height: 90px;
-    background: #142B45;
+
+/* =========================================
+   NCE³ 2027 — FLOATING NAVIGATION
+   Reference design: white + forest green
+========================================= */
+
+.navbar.navbar {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1264px, calc(100% - 28px));
+    min-height: 76px;
+    padding: 10px 22px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 8px 3%;
-    position: sticky;
-    top: 0;
+    gap: 18px;
+
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid #d5e8de;
+    border-radius: 999px;
+    box-shadow: 0 8px 26px rgba(5, 46, 30, 0.14);
+
     z-index: 1000;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
-.logo {
+/* BRAND */
+
+.navbar .logo {
     display: flex;
     align-items: center;
-    gap: 12px;
-    color: #FFFFFF;
-    font-size: 23px;
-    font-weight: 700;
+    gap: 10px;
+    min-width: 0;
+
+    color: #052e1e;
+    font-family: "Unbounded", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
     white-space: nowrap;
 }
 
-.logo img {
-    width: 55px;
-    height: 55px;
+.navbar .logo img {
+    width: 44px;
+    height: 44px;
     object-fit: contain;
 }
 
-.navbar nav {
+/* NAVIGATION LINKS */
+
+.navbar.navbar nav {
     display: flex;
     align-items: center;
 }
 
-.nav-links {
+.navbar .nav-links {
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 20px;
     list-style: none;
 }
 
-.nav-links li {
+.navbar .nav-links li {
     position: relative;
+    width: auto;
 }
 
-.nav-links a {
-    color: #FFFFFF;
-    font-size: 14px;
-    font-weight: 600;
-    padding: 12px 0;
-    transition: color 0.3s ease;
+.navbar .nav-links a {
+    display: inline-block;
+    padding: 10px 0;
+
+    color: #111827;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
     white-space: nowrap;
+
+    transition: color 0.2s ease;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
-    color: #D69A6B;
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #0b5d3b;
 }
 
+/* DROPDOWN */
 
-/* Dropdown */
-
-.nav-links .dropdown-menu {
+.navbar .nav-links .dropdown-menu {
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
-    min-width: 230px;
-    background: #142B45;
-    list-style: none;
+
+    min-width: 220px;
     padding: 10px 0;
-    border-top: 3px solid #B7794B;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    background: #fff;
+    border: 1px solid #d5e8de;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(5, 46, 30, 0.12);
+
+    list-style: none;
     z-index: 1001;
 }
 
-.nav-links .dropdown:hover .dropdown-menu {
+.navbar .nav-links .dropdown:hover .dropdown-menu {
     display: block;
 }
 
-.nav-links .dropdown-menu li {
-    width: 100%;
-}
-
-.nav-links .dropdown-menu a {
+.navbar .nav-links .dropdown-menu a {
     display: block;
-    padding: 11px 18px;
-    color: #FFFFFF;
+    padding: 10px 16px;
 }
 
-.nav-links .dropdown-menu a:hover {
-    background: #315B78;
-    color: #FFFFFF;
-}
+/* RIGHT SIDE / ISHRAE LOGO */
 
-
-/* Right side logo and menu */
-
-.navbar-right {
+.navbar .navbar-right {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 18px;
-    height: 100%;
+    gap: 12px;
 }
 
-.navbar-right img {
+.navbar .navbar-right img {
     display: block;
-    height: 74px;
     width: auto;
-    max-width: 210px;
+    height: 48px;
+    max-width: 150px;
     object-fit: contain;
-    background: transparent;
 }
 
+/* MOBILE MENU BUTTON */
 
-/* Mobile menu button */
-
-.menu-toggle {
+.navbar .menu-toggle {
     display: none;
+    padding: 5px;
+
     background: transparent;
     border: none;
-    color: #FFFFFF;
-    font-size: 28px;
-    cursor: pointer;
+    color: #052e1e;
+    font-size: 27px;
+    line-height: 1;
 }
 
+/* TABLET AND MOBILE NAVIGATION */
 
-/* Tablet and mobile */
-
-@media (max-width: 900px) {
-    .navbar {
-        min-height: 85px;
-    }
-    .menu-toggle {
+@media (max-width: 1080px) {
+    .navbar .menu-toggle {
         display: block;
     }
-    .navbar nav {
+
+    .navbar.navbar nav {
         display: none;
         position: absolute;
-        top: 100%;
+        top: calc(100% + 10px);
         left: 0;
         width: 100%;
-        background: #142B45;
-        padding: 15px 5%;
-        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        padding: 16px 22px;
+
+        background: rgba(255, 255, 255, 0.98);
+        border: 1px solid #d5e8de;
+        border-radius: 20px;
+        box-shadow: 0 8px 26px rgba(5, 46, 30, 0.14);
     }
-    .navbar nav.active {
+
+    .navbar.navbar nav.active {
         display: block;
     }
-    .nav-links {
+
+    .navbar .nav-links {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 0;
+        align-items: stretch;
+        gap: 2px;
     }
-    .nav-links li {
+
+    .navbar .nav-links li {
         width: 100%;
     }
-    .nav-links a {
+
+    .navbar .nav-links a {
         display: block;
         width: 100%;
         padding: 12px 5px;
-        font-size: 15px;
+        font-size: 13px;
     }
-    .navbar-right img {
-        height: 68px;
-        max-width: 180px;
+
+    .navbar .nav-links .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        border-radius: 8px;
+        margin-top: 4px;
     }
 }
 
-
-/* Small mobile */
+/* SMALL MOBILE SCREENS */
 
 @media (max-width: 600px) {
-    .navbar {
-        min-height: 75px;
-        padding: 8px 3%;
-    }
-    .logo {
-        font-size: 18px;
-        gap: 7px;
-    }
-    .logo img {
-        width: 42px;
-        height: 42px;
-    }
-    .navbar-right {
+    .navbar.navbar {
+        top: 10px;
+        width: calc(100% - 20px);
+        min-height: 64px;
+        padding: 8px 13px;
         gap: 8px;
     }
-    .navbar-right img {
-        height: 58px;
-        max-width: 140px;
+
+    .navbar .logo {
+        gap: 7px;
+        font-size: 12px;
     }
-    .menu-toggle {
+
+    .navbar .logo img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .navbar .navbar-right {
+        gap: 7px;
+    }
+
+    .navbar .navbar-right img {
+        height: 38px;
+        max-width: 100px;
+    }
+
+    .navbar .menu-toggle {
         font-size: 25px;
     }
+}
+/* SUBMIT NAVIGATION BUTTON */
+.nav-links .nav-submit {
+    background: #0b5d3b;
+    color: #ffffff;
+    padding: 11px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links .nav-submit:hover {
+    background: #06452c;
+    color: #ffffff;
+    transform: translateY(-2px);
 }

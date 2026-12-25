@@ -1,133 +1,63 @@
+
+/* =========================================
+   NCE³ 2027 — RESPONSIVE STYLES
+========================================= */
+
 /* TABLETS */
 
 @media (max-width: 1100px) {
-    .navbar {
-        padding: 12px 4%;
-    }
-    .nav-links {
-        gap: 13px;
-    }
-    .nav-links a {
-        font-size: 13px;
+    section {
+        padding-left: 6%;
+        padding-right: 6%;
     }
 }
-
-
-/* MOBILE NAVIGATION */
-
-@media (max-width: 900px) {
-    .navbar {
-        min-height: 70px;
-    }
-    .menu-toggle {
-        display: block;
-    }
-    .navbar nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #142B45;
-        padding: 15px 5%;
-        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
-    }
-    .navbar nav.active {
-        display: block;
-    }
-    .nav-links {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0;
-    }
-    .nav-links li {
-        width: 100%;
-    }
-    .nav-links a {
-        display: block;
-        width: 100%;
-        padding: 12px 5px;
-        font-size: 15px;
-    }
-    /* Mobile dropdown */
-    .nav-links .dropdown-menu {
-        position: static;
-        display: none;
-        width: 100%;
-        box-shadow: none;
-        border-top: 1px solid #B7794B;
-        padding-left: 15px;
-    }
-    .nav-links .dropdown:hover .dropdown-menu {
-        display: block;
-    }
-    /* ISHRAE LOGO */
-    .navbar-right {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-    }
-    .navbar-right img {
-        height: 60px;
-        width: auto;
-        max-width: 180px;
-        object-fit: contain;
-    }
-}
-
 
 /* SMALL MOBILE SCREENS */
 
 @media (max-width: 600px) {
+
     section {
         padding: 50px 6%;
     }
-    .logo {
-        font-size: 19px;
-    }
-    .logo img {
-        width: 40px;
-        height: 40px;
-    }
-    /* ISHRAE LOGO ON SMALL SCREENS */
-    .navbar-right img {
-        height: 48px;
-        width: auto;
-        max-width: 140px;
-        object-fit: contain;
-    }
-    .navbar-right {
-        gap: 8px;
-    }
+
     .hero {
         min-height: 75vh;
         padding: 60px 6%;
     }
+
     .hero h1 {
         font-size: 45px;
     }
+
     .hero h2 {
         font-size: 19px;
     }
+
     .conference-date {
         font-size: 15px;
     }
+
     .tagline {
         font-size: 16px;
     }
+
     .register-btn {
         padding: 13px 28px;
     }
+
     .about-section h2,
     .news-section h2 {
         font-size: 25px;
     }
+
     .about-section p {
         font-size: 15px;
     }
+
     .news-container {
         grid-template-columns: 1fr;
     }
+
     .footer {
         padding: 35px 6%;
     }

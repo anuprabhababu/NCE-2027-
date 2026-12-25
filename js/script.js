@@ -15,3 +15,37 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+
+/* =========================================
+   TECHNICAL TRACK FILTERS
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+    const filterButtons = document.querySelectorAll(".track-filter");
+    const trackCards = document.querySelectorAll(".track-card");
+
+    filterButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+            const selectedFilter = button.dataset.filter;
+
+            filterButtons.forEach(function (item) {
+                item.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            trackCards.forEach(function (card) {
+                const category = card.dataset.category;
+
+                if (
+                    selectedFilter === "all" ||
+                    category === selectedFilter
+                ) {
+                    card.classList.remove("hidden");
+                } else {
+                    card.classList.add("hidden");
+                }
+            });
+        });
+    });
+});

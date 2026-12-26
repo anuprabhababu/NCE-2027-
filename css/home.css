@@ -299,24 +299,27 @@
 ================================ */
 
 .schedule-section {
-    background: #F7F9FB;
+    background: #ffffff;
+    padding: 75px 6%;
 }
 
 .schedule-intro {
     max-width: 800px;
-    margin: 0 auto 35px;
+    margin: 0 auto 40px;
     text-align: center;
     line-height: 1.9;
+    color: #526158;
+    font-size: 15px;
 }
 
 .schedule-wrapper {
     max-width: 1000px;
     margin: 35px auto;
     overflow-x: auto;
-    background: #FFFFFF;
-    border-radius: 8px;
-    box-shadow: 0 5px 20px rgba(20, 43, 69, 0.07);
-    border: 1px solid #D6DEE5;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(7, 61, 42, 0.07);
+    border: 1px solid #dce9df;
 }
 
 .schedule-table {
@@ -326,12 +329,12 @@
 }
 
 .schedule-table thead {
-    background: #142B45;
-    color: #FFFFFF;
+    background: #073d2a;
+    color: #ffffff;
 }
 
 .schedule-table th {
-    padding: 20px 25px;
+    padding: 21px 25px;
     text-align: left;
     font-size: 15px;
     letter-spacing: 0.5px;
@@ -339,8 +342,8 @@
 }
 
 .schedule-table td {
-    padding: 20px 25px;
-    border-bottom: 1px solid #D6DEE5;
+    padding: 23px 25px;
+    border-bottom: 1px solid #e5eee7;
     vertical-align: middle;
 }
 
@@ -349,15 +352,14 @@
 }
 
 .schedule-table tbody tr:hover {
-    background: #F7F9FB;
+    background: #f5f9f5;
 }
 
 .schedule-time {
     display: inline-block;
-    color: #B7794B;
+    color: #0b5d3b;
     font-size: 13px;
     font-weight: 700;
-    white-space: nowrap;
 }
 
 .schedule-event {
@@ -372,48 +374,59 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #E8EDF1;
-    color: #142B45;
-    border-radius: 5px;
-    font-size: 14px;
+    background: #e7f2e9;
+    color: #0b5d3b;
+    border-radius: 50%;
     font-weight: 700;
+    font-size: 13px;
 }
 
 .schedule-event h3 {
     font-size: 17px;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
+    color: #073d2a;
 }
 
 .schedule-event p {
     font-size: 13px;
-    line-height: 1.6;
+    line-height: 1.7;
+    color: #65736a;
 }
 
 .schedule-note {
     max-width: 800px;
-    margin: 30px auto 0;
-    padding: 20px;
+    margin: 35px auto 0;
+    padding: 22px 25px;
     text-align: center;
-    background: #E8EDF1;
-    border-left: 4px solid #B7794B;
-    border-radius: 5px;
+    background: #edf7f1;
+    border-left: 4px solid #0b5d3b;
+    border-radius: 8px;
 }
 
 .schedule-note p {
     font-size: 14px;
+    line-height: 1.8;
+    color: #344c3e;
 }
 
 @media (max-width: 600px) {
+    .schedule-section {
+        padding: 50px 5%;
+    }
+
     .schedule-wrapper {
         margin: 25px auto;
     }
+
     .schedule-table th,
     .schedule-table td {
-        padding: 15px;
+        padding: 16px;
     }
+
     .schedule-event {
         gap: 12px;
     }
+
     .schedule-event h3 {
         font-size: 15px;
     }
@@ -757,46 +770,43 @@
     }
 }
 
-
 /* CONTACT PAGE */
 
 .contact-section {
-    background: #F7F9FB;
-    padding: 70px 8%;
+    background: #ffffff;
+    padding: 75px 8%;
 }
 
 .contact-section .section-heading {
     text-align: center;
-    max-width: 750px;
-    margin: 0 auto 55px;
+    max-width: 800px;
+    margin: 0 auto 60px;
 }
 
-.section-heading>span {
-    color: #B7794B;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
+.contact-section .section-heading > span {
+    color: #0b5d3b;
 }
 
-.section-heading h2 {
-    font-size: 34px;
-    margin: 10px 0 15px;
+.contact-section .section-heading h2 {
+    color: #073d2a;
 }
 
-.section-heading p {
+.contact-section .section-heading p {
+    color: #64736a;
     line-height: 1.8;
 }
 
 .contact-group {
     max-width: 1100px;
-    margin: 0 auto 55px;
+    margin: 0 auto 60px;
 }
 
 .contact-group-title {
-    font-size: 25px;
+    font-size: 24px;
+    color: #073d2a;
     margin-bottom: 25px;
-    padding-left: 15px;
-    border-left: 4px solid #B7794B;
+    padding-left: 16px;
+    border-left: 4px solid #0b5d3b;
 }
 
 .contact-container {
@@ -805,96 +815,108 @@
     gap: 25px;
 }
 
+.contact-container.institution-contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .contact-card {
-    background: #FFFFFF;
-    border: 1px solid #D6DEE5;
-    border-radius: 8px;
+    background: #f8faf7;
+    border: 1px solid #dce9df;
+    border-top: 4px solid #0b5d3b;
+    border-radius: 12px;
     padding: 30px;
-    box-shadow: 0 5px 18px rgba(20, 43, 69, 0.07);
-    transition: 0.3s ease;
+    box-shadow: 0 5px 18px rgba(7, 61, 42, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .contact-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(20, 43, 69, 0.12);
-    border-top: 3px solid #B7794B;
+    box-shadow: 0 10px 25px rgba(7, 61, 42, 0.10);
 }
 
 .contact-icon {
     width: 42px;
     height: 42px;
-    background: #142B45;
-    color: #D69A6B;
+    background: #e3f1e7;
+    color: #0b5d3b;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 5px;
-    font-weight: 700;
-    font-size: 14px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 13px;
     margin-bottom: 20px;
 }
 
 .contact-card h3 {
-    font-size: 21px;
+    font-size: 20px;
+    color: #073d2a;
     margin-bottom: 10px;
 }
 
-.contact-card>p {
+.contact-card > p {
     font-size: 14px;
     line-height: 1.8;
+    color: #526158;
 }
 
 .contact-role {
-    color: #647585;
+    color: #718078;
     margin-bottom: 20px;
 }
 
 .contact-detail {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 5px;
     margin-top: 15px;
-    padding-top: 12px;
-    border-top: 1px solid #E8EDF1;
+    padding-top: 13px;
+    border-top: 1px solid #dce9df;
 }
 
 .contact-detail span {
-    color: #647585;
-    font-size: 12px;
+    color: #718078;
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
 .contact-detail a {
-    color: #315B78;
+    color: #0b5d3b;
     font-size: 14px;
     font-weight: 600;
+    text-decoration: none;
     overflow-wrap: anywhere;
 }
 
 .contact-detail a:hover {
-    color: #B7794B;
+    color: #c9824e;
+    text-decoration: underline;
 }
 
 @media (max-width: 600px) {
     .contact-section {
         padding: 50px 6%;
     }
+
     .contact-section .section-heading h2 {
-        font-size: 27px;
+        font-size: 25px;
     }
+
     .contact-group-title {
-        font-size: 22px;
+        font-size: 21px;
     }
-    .contact-container {
+
+    .contact-container,
+    .contact-container.institution-contact {
         grid-template-columns: 1fr;
     }
+
     .contact-card {
         padding: 25px;
     }
 }
-
 
 /* COMMITTEE PAGES */
 
@@ -2249,6 +2271,28 @@
     margin-bottom: 10px;
 }
 
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-contact h3 {
+    margin-bottom: 22px;
+}
+
+.footer-contact p {
+    max-width: 280px;
+    margin-bottom: 12px;
+    color: #d1e0d6;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-contact .footer-event-date {
+    margin-top: 12px;
+}
+
 .footer-contact .footer-event-date {
     display: inline-block;
     color: #fff;
@@ -3365,4 +3409,102 @@
 .venue-hero .reference-hero-venue {
     margin-top: 25px;
     margin-bottom: 0;
+}
+/* REGISTRATION PAGE - CENTERED CMT BUTTON */
+
+.registration-submit-box {
+    max-width: 850px;
+    margin: 65px auto 70px;
+    padding: 45px 30px;
+    text-align: center;
+    background: #edf7f1;
+    border: 1px solid #d5e8de;
+    border-radius: 16px;
+}
+
+.registration-submit-box h3 {
+    color: #073d2a;
+    font-size: 25px;
+    margin-bottom: 16px;
+}
+
+.registration-submit-box p {
+    color: #344052;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.registration-submit-box .primary-btn {
+    display: inline-block;
+    margin: 0 auto;
+}
+
+/* PRESENTATION AND SUBMISSION RESOURCES */
+
+.presentation-resources {
+    max-width: 1000px;
+    margin: 65px auto;
+    padding: 40px 30px;
+}
+
+.presentation-resources > h2 {
+    color: #073d2a;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.resource-item {
+    background: #f5f8f3;
+    border: 1px solid #dce9df;
+    border-left: 4px solid #0b5d3b;
+    border-radius: 12px;
+    padding: 25px 28px;
+    margin-bottom: 20px;
+}
+
+.resource-item h3 {
+    color: #073d2a;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.resource-item p {
+    color: #344052;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.resource-item a {
+    display: inline-block;
+    color: #0b5d3b;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.resource-item a:hover {
+    color: #c9824e;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .presentation-resources {
+        padding: 30px 18px;
+        margin: 40px auto;
+    }
+
+    .presentation-resources > h2 {
+        font-size: 23px;
+    }
+
+    .resource-item {
+        padding: 20px;
+    }
+
+    .resource-item h3 {
+        font-size: 17px;
+    }
 }

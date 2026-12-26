@@ -3508,3 +3508,239 @@
         font-size: 17px;
     }
 }
+
+/* CALL FOR PAPERS - SECTION SPACING */
+
+.guidelines-section {
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+.submission-process-section {
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+.guidelines-section .section-heading {
+    margin-bottom: 55px;
+}
+
+.submission-process-section .section-heading {
+    margin-bottom: 40px;
+}
+
+.guidelines-section .guideline-card {
+    margin-bottom: 40px;
+    padding: 32px 35px;
+}
+
+.guidelines-section .guideline-card:last-child {
+    margin-bottom: 0;
+}
+
+.guidelines-section .guideline-card h3 {
+    margin-bottom: 18px;
+}
+
+.guidelines-section .guideline-card p {
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.guidelines-section .guideline-card p:last-child {
+    margin-bottom: 0;
+}
+
+.submission-process-section > p {
+    margin-bottom: 30px;
+    line-height: 2;
+}
+
+.submission-process-section .submission-steps {
+    margin-top: 30px;
+    padding-left: 35px;
+}
+
+.submission-process-section .submission-steps li {
+    margin-bottom: 20px;
+    line-height: 1.9;
+}
+
+/* PAYMENT PAGE */
+
+.payment-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.payment-intro {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #53645A;
+    line-height: 1.8;
+}
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.payment-option {
+    display: block;
+    cursor: pointer;
+    border: 1px solid #DCE5DC;
+    border-radius: 12px;
+    padding: 22px 25px;
+    background: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.payment-option:hover {
+    border-color: #43865A;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(30, 70, 40, 0.08);
+}
+
+.payment-option:has(input:checked) {
+    border: 2px solid #43865A;
+    background: #F3F8F1;
+}
+
+.payment-option input {
+    margin-right: 15px;
+    accent-color: #43865A;
+}
+
+.payment-option-content {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% - 35px);
+    gap: 15px;
+}
+
+.payment-category {
+    color: #183B2B;
+    font-weight: 600;
+}
+
+.payment-price {
+    color: #34764A;
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.payment-summary {
+    text-align: center;
+    margin-top: 40px;
+    padding: 30px;
+    background: #F3F7F1;
+    border-radius: 14px;
+}
+
+.payment-summary > p:first-child {
+    color: #53645A;
+    margin-bottom: 10px;
+}
+
+.payment-summary h2 {
+    color: #183B2B;
+    margin-bottom: 25px;
+}
+
+.payment-button:disabled,
+#payment-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.payment-note {
+    margin-top: 18px;
+    color: #718076;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .payment-option {
+        padding: 18px 15px;
+    }
+
+    .payment-option-content {
+        gap: 8px;
+    }
+
+    .payment-category {
+        font-size: 14px;
+    }
+
+    .payment-price {
+        font-size: 17px;
+    }
+
+    .payment-summary {
+        padding: 25px 15px;
+    }
+}
+
+/* REGISTRATION AND PAYMENT BOXES */
+
+.registration-action-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 70px;
+}
+
+.registration-action-container .registration-submit-box {
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.registration-action-container .registration-submit-box p {
+    max-width: 400px;
+}
+
+.registration-action-container .registration-submit-box .primary-btn {
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .registration-action-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* CALL FOR PAPERS - READY TO JOIN BOX */
+
+.submission-box {
+    margin-top: 60px;
+    padding: 45px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+    background: #F3F7F1;
+    border-radius: 14px;
+}
+
+.submission-box h3 {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.submission-box .primary-btn {
+    margin: 0;
+}

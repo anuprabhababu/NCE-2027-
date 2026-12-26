@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | NCE³ 2027</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div id="navbar"></div>
+
+    <!-- PAYMENT PAGE CONTENT -->
+    <main>
+
+        <section class="reference-hero venue-hero">
+            <div class="hero-content">
+                <p>CONFERENCE REGISTRATION</p>
+                <h1>Complete Your Payment</h1>
+                <span>Secure your participation at NCE³ MACE 2027.</span>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <p>REGISTRATION PAYMENT</p>
+                <h2>Choose Your Registration Category</h2>
+                <span>Select the category applicable to you.</span>
+            </div>
+
+           
+<div class="payment-container">
+
+    <div class="payment-intro">
+        <p>Please select the registration category that applies to you.
+        The corresponding registration fee will be displayed below.</p>
+    </div>
+
+    <div class="payment-options">
+
+        <label class="payment-option">
+            <input type="radio" name="registration-category" value="student-ishrae">
+            <span class="payment-option-content">
+                <span class="payment-category">Student – ISHRAE Member</span>
+                <span class="payment-price">₹2,000</span>
+            </span>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="registration-category" value="student-non-ishrae">
+            <span class="payment-option-content">
+                <span class="payment-category">Student – Non-ISHRAE Member</span>
+                <span class="payment-price">₹2,200</span>
+            </span>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="registration-category" value="faculty-research">
+            <span class="payment-option-content">
+                <span class="payment-category">Faculty / Research Scholar</span>
+                <span class="payment-price">₹3,000</span>
+            </span>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="registration-category" value="industry">
+            <span class="payment-option-content">
+                <span class="payment-category">Industry Delegate</span>
+                <span class="payment-price">₹3,500</span>
+            </span>
+        </label>
+
+    </div>
+
+    <div class="payment-summary">
+        <p>Selected Registration Fee</p>
+        <h2 id="selected-amount">Select a category</h2>
+
+        <button type="button" class="primary-btn" id="payment-button" disabled>
+            PROCEED TO PAYMENT →
+        </button>
+
+        <p class="payment-note">
+            You will be redirected to the secure payment gateway.
+        </p>
+    </div>
+
+</div>
+
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER WILL BE ADDED HERE -->
+
+<script>
+    const categoryOptions = document.querySelectorAll(
+        'input[name="registration-category"]'
+    );
+
+    const selectedAmount = document.getElementById("selected-amount");
+    const paymentButton = document.getElementById("payment-button");
+
+    const fees = {
+        "student-ishrae": 2000,
+        "student-non-ishrae": 2200,
+        "faculty-research": 3000,
+        "industry": 3500
+    };
+
+    categoryOptions.forEach(option => {
+        option.addEventListener("change", function () {
+            const amount = fees[this.value];
+
+            selectedAmount.textContent = "₹" + amount.toLocaleString("en-IN");
+            paymentButton.disabled = false;
+        });
+    });
+
+    paymentButton.addEventListener("click", function () {
+        alert("Razorpay payment integration will be connected here.");
+    });
+</script>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

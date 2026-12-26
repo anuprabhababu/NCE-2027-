@@ -232,18 +232,19 @@
         font-size: 25px;
     }
 }
-/* SUBMIT NAVIGATION BUTTON */
-.nav-links .nav-submit {
-    background: #0b5d3b;
-    color: #ffffff;
-    padding: 11px 22px;
-    border-radius: 999px;
+/* SUBMIT NAVIGATION LINK */
+.navbar .nav-links a.nav-submit {
+    background: transparent;
+    color: #111827;
+    padding: 10px 0;
+    border-radius: 0;
     font-weight: 700;
-    transition: background 0.3s ease, transform 0.3s ease;
+    box-shadow: none;
 }
 
-.nav-links .nav-submit:hover {
-    background: #06452c;
-    color: #ffffff;
-    transform: translateY(-2px);
+.navbar .nav-links a.nav-submit:hover,
+.navbar .nav-links a.nav-submit.active {
+    background: transparent;
+    color: #0b5d3b;
+    transform: none;
 }

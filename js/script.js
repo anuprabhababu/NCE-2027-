@@ -49,3 +49,72 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 });
+
+/* =================================
+   CONFERENCE GALLERY SLIDESHOW
+================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const slides = document.querySelectorAll(".gallery-slide");
+    const dots = document.querySelectorAll(".gallery-dot");
+    const prevButton = document.querySelector(".gallery-prev");
+    const nextButton = document.querySelector(".gallery-next");
+    const slideshow = document.querySelector(".gallery-slideshow");
+
+    if (!slides.length || !dots.length || !prevButton || !nextButton) {
+        return;
+    }
+
+    let currentIndex = 0;
+    let slideshowInterval;
+
+    function showSlide(index) {
+        slides[currentIndex].classList.remove("active");
+        dots[currentIndex].classList.remove("active");
+
+        currentIndex = (index + slides.length) % slides.length;
+
+        slides[currentIndex].classList.add("active");
+        dots[currentIndex].classList.add("active");
+    }
+
+    function nextSlide() {
+        showSlide(currentIndex + 1);
+    }
+
+    function previousSlide() {
+        showSlide(currentIndex - 1);
+    }
+
+    function startSlideshow() {
+        clearInterval(slideshowInterval);
+        slideshowInterval = setInterval(nextSlide, 4000);
+    }
+
+    nextButton.addEventListener("click", function () {
+        nextSlide();
+        startSlideshow();
+    });
+
+    prevButton.addEventListener("click", function () {
+        previousSlide();
+        startSlideshow();
+    });
+
+    dots.forEach(function (dot, index) {
+        dot.addEventListener("click", function () {
+            showSlide(index);
+            startSlideshow();
+        });
+    });
+
+    slideshow.addEventListener("mouseenter", function () {
+        clearInterval(slideshowInterval);
+    });
+
+    slideshow.addEventListener("mouseleave", startSlideshow);
+
+    startSlideshow();
+
+});
